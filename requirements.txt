@@ -1,0 +1,15 @@
+# Requirements untuk Tugas Pengolahan Citra Video
+# Mata Kuliah: Pengolahan Citra Video
+# Tugas 1 & 2: Smoothing, Blurring, dan Deteksi Warna HSV
+
+# Library utama untuk pengolahan citra dan computer vision
+opencv-python>=4.8.0
+
+# Library untuk operasi numerik dan array
+numpy>=1.24.0
+
+# Optional: Untuk visualisasi dan plotting (jika diperlukan)
+# matplotlib>=3.7.0
+
+# Optional: Untuk GUI tambahan (jika diperlukan)
+# pillow>=10.0.0
